@@ -134,6 +134,12 @@ export const adminNavItems: NavSection[] = [
                 icon: "Users", // ✅ String
                 roles: ["ADMIN"],
             },
+            {
+                title: "Riders",
+                href: "/admin/dashboard/riders-management",
+                icon: "Bike", // ✅ String
+                roles: ["ADMIN"],
+            }
         ],
     },
     {
